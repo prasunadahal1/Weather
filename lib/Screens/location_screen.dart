@@ -44,6 +44,10 @@ class _LocationScreenState extends State<LocationScreen> {
         weatherIcon = 'error';
         weatherMessage = 'unable to get data';
         cityName = '';
+        time=0;
+        timee2=0;
+        humidity=0;
+        humidityy=0;
         return;
       }
       double temperature = weatherData['main']['temp'];
@@ -656,7 +660,7 @@ class _LocationScreenState extends State<LocationScreen> {
                               Icon(
                                 Icons.water_drop,
                                 size: 45,
-                                color: Colors.lightBlueAccent,
+                                color: Colors.white,
                               ),
                               Text('Humidity',
                                 style: TextStyle(
